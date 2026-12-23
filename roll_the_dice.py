@@ -32,3 +32,13 @@ print(f'3点出现了{f3}次')
 print(f'4点出现了{f4}次')
 print(f'5点出现了{f5}次')
 print(f'6点出现了{f6}次')
+
+
+counters = [0] * 6
+# 模拟掷色子记录每种点数出现的次数
+for _ in range(6000):
+    face = random.randrange(1, 7)
+    counters[face - 1] += 1
+# 输出每种点数出现的次数
+for face in range(1, 7):
+    print(f'{face}点出现了{counters[face - 1]}次')
